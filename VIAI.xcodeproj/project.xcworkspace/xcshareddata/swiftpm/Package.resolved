@@ -1,0 +1,15 @@
+{
+  "originHash" : "cf63d3493b48521e1d7be0b1c0c00dab82a5bb75f3d19e41b2ce191fd38dad72",
+  "pins" : [
+    {
+      "identity" : "ios-sdk",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/ActiveLook/ios-sdk.git",
+      "state" : {
+        "revision" : "a39839fbd900cc54f2f3ae80e91ba2e13991c4a6",
+        "version" : "4.5.5"
+      }
+    }
+  ],
+  "version" : 3
+}

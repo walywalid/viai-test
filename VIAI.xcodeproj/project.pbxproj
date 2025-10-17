@@ -1,0 +1,630 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		22E8B0E02E4A809D00C6B54F /* ActiveLookSDK in Frameworks */ = {isa = PBXBuildFile; productRef = 22E8B0DF2E4A809D00C6B54F /* ActiveLookSDK */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		22E8B0AD2E4A644A00C6B54F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 22E8B0972E4A644800C6B54F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 22E8B09E2E4A644800C6B54F;
+			remoteInfo = IJAI;
+		};
+		22E8B0B72E4A644A00C6B54F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 22E8B0972E4A644800C6B54F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 22E8B09E2E4A644800C6B54F;
+			remoteInfo = IJAI;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		22E8B09F2E4A644800C6B54F /* VIAI.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = VIAI.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		22E8B0AC2E4A644A00C6B54F /* VIAITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = VIAITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		22E8B0B62E4A644A00C6B54F /* VIAIUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = VIAIUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		22E8B0CB2E4A67EE00C6B54F /* Exceptions for "IJAI" folder in "VIAI" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 22E8B09E2E4A644800C6B54F /* VIAI */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		22E8B0A12E4A644800C6B54F /* IJAI */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				22E8B0CB2E4A67EE00C6B54F /* Exceptions for "IJAI" folder in "VIAI" target */,
+			);
+			path = IJAI;
+			sourceTree = "<group>";
+		};
+		22E8B0AF2E4A644A00C6B54F /* IJAITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = IJAITests;
+			sourceTree = "<group>";
+		};
+		22E8B0B92E4A644A00C6B54F /* IJAIUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = IJAIUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		22E8B09C2E4A644800C6B54F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				22E8B0E02E4A809D00C6B54F /* ActiveLookSDK in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		22E8B0A92E4A644A00C6B54F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		22E8B0B32E4A644A00C6B54F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		22E8B0962E4A644800C6B54F = {
+			isa = PBXGroup;
+			children = (
+				22E8B0A12E4A644800C6B54F /* IJAI */,
+				22E8B0AF2E4A644A00C6B54F /* IJAITests */,
+				22E8B0B92E4A644A00C6B54F /* IJAIUITests */,
+				22E8B0A02E4A644800C6B54F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		22E8B0A02E4A644800C6B54F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				22E8B09F2E4A644800C6B54F /* VIAI.app */,
+				22E8B0AC2E4A644A00C6B54F /* VIAITests.xctest */,
+				22E8B0B62E4A644A00C6B54F /* VIAIUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		22E8B09E2E4A644800C6B54F /* VIAI */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 22E8B0C02E4A644A00C6B54F /* Build configuration list for PBXNativeTarget "VIAI" */;
+			buildPhases = (
+				22E8B09B2E4A644800C6B54F /* Sources */,
+				22E8B09C2E4A644800C6B54F /* Frameworks */,
+				22E8B09D2E4A644800C6B54F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				22E8B0A12E4A644800C6B54F /* IJAI */,
+			);
+			name = VIAI;
+			packageProductDependencies = (
+				22E8B0DF2E4A809D00C6B54F /* ActiveLookSDK */,
+			);
+			productName = IJAI;
+			productReference = 22E8B09F2E4A644800C6B54F /* VIAI.app */;
+			productType = "com.apple.product-type.application";
+		};
+		22E8B0AB2E4A644A00C6B54F /* VIAITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 22E8B0C32E4A644A00C6B54F /* Build configuration list for PBXNativeTarget "VIAITests" */;
+			buildPhases = (
+				22E8B0A82E4A644A00C6B54F /* Sources */,
+				22E8B0A92E4A644A00C6B54F /* Frameworks */,
+				22E8B0AA2E4A644A00C6B54F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				22E8B0AE2E4A644A00C6B54F /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				22E8B0AF2E4A644A00C6B54F /* IJAITests */,
+			);
+			name = VIAITests;
+			packageProductDependencies = (
+			);
+			productName = IJAITests;
+			productReference = 22E8B0AC2E4A644A00C6B54F /* VIAITests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		22E8B0B52E4A644A00C6B54F /* VIAIUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 22E8B0C62E4A644A00C6B54F /* Build configuration list for PBXNativeTarget "VIAIUITests" */;
+			buildPhases = (
+				22E8B0B22E4A644A00C6B54F /* Sources */,
+				22E8B0B32E4A644A00C6B54F /* Frameworks */,
+				22E8B0B42E4A644A00C6B54F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				22E8B0B82E4A644A00C6B54F /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				22E8B0B92E4A644A00C6B54F /* IJAIUITests */,
+			);
+			name = VIAIUITests;
+			packageProductDependencies = (
+			);
+			productName = IJAIUITests;
+			productReference = 22E8B0B62E4A644A00C6B54F /* VIAIUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		22E8B0972E4A644800C6B54F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					22E8B09E2E4A644800C6B54F = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					22E8B0AB2E4A644A00C6B54F = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 22E8B09E2E4A644800C6B54F;
+					};
+					22E8B0B52E4A644A00C6B54F = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 22E8B09E2E4A644800C6B54F;
+					};
+				};
+			};
+			buildConfigurationList = 22E8B09A2E4A644800C6B54F /* Build configuration list for PBXProject "VIAI" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 22E8B0962E4A644800C6B54F;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				22E8B0DE2E4A809D00C6B54F /* XCRemoteSwiftPackageReference "ios-sdk" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 22E8B0A02E4A644800C6B54F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				22E8B09E2E4A644800C6B54F /* VIAI */,
+				22E8B0AB2E4A644A00C6B54F /* VIAITests */,
+				22E8B0B52E4A644A00C6B54F /* VIAIUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		22E8B09D2E4A644800C6B54F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		22E8B0AA2E4A644A00C6B54F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		22E8B0B42E4A644A00C6B54F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		22E8B09B2E4A644800C6B54F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		22E8B0A82E4A644A00C6B54F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		22E8B0B22E4A644A00C6B54F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		22E8B0AE2E4A644A00C6B54F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 22E8B09E2E4A644800C6B54F /* VIAI */;
+			targetProxy = 22E8B0AD2E4A644A00C6B54F /* PBXContainerItemProxy */;
+		};
+		22E8B0B82E4A644A00C6B54F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 22E8B09E2E4A644800C6B54F /* VIAI */;
+			targetProxy = 22E8B0B72E4A644A00C6B54F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		22E8B0BE2E4A644A00C6B54F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 7Z3435VFJ6;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		22E8B0BF2E4A644A00C6B54F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 7Z3435VFJ6;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		22E8B0C12E4A644A00C6B54F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
+				CODE_SIGN_ENTITLEMENTS = IJAI/IJAI.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = NUAFG3KR92;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = IJAI/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = VIAI;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.sports";
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "We use Bluetooth to connect to your V-Lens";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "We read heart rate, distance, and pace for your HUD.";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "We log workouts and metrics.";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "VIAI needs location access to provide accurate weather information for your current location.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "VIAI needs location access to provide accurate weather information for your current location.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = walid.VIAI;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		22E8B0C22E4A644A00C6B54F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
+				CODE_SIGN_ENTITLEMENTS = IJAI/IJAI.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = NUAFG3KR92;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = IJAI/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = VIAI;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.sports";
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "We use Bluetooth to connect to your V-Lens";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "We read heart rate, distance, and pace for your HUD.";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "We log workouts and metrics.";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "VIAI needs location access to provide accurate weather information for your current location.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "VIAI needs location access to provide accurate weather information for your current location.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = walid.VIAI;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		22E8B0C42E4A644A00C6B54F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7Z3435VFJ6;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "-.IJAITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/VIAI.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/VIAI";
+			};
+			name = Debug;
+		};
+		22E8B0C52E4A644A00C6B54F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7Z3435VFJ6;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "-.IJAITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/VIAI.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/VIAI";
+			};
+			name = Release;
+		};
+		22E8B0C72E4A644A00C6B54F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7Z3435VFJ6;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "-.IJAIUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = IJAI;
+			};
+			name = Debug;
+		};
+		22E8B0C82E4A644A00C6B54F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7Z3435VFJ6;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "-.IJAIUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = IJAI;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		22E8B09A2E4A644800C6B54F /* Build configuration list for PBXProject "VIAI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				22E8B0BE2E4A644A00C6B54F /* Debug */,
+				22E8B0BF2E4A644A00C6B54F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		22E8B0C02E4A644A00C6B54F /* Build configuration list for PBXNativeTarget "VIAI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				22E8B0C12E4A644A00C6B54F /* Debug */,
+				22E8B0C22E4A644A00C6B54F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		22E8B0C32E4A644A00C6B54F /* Build configuration list for PBXNativeTarget "VIAITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				22E8B0C42E4A644A00C6B54F /* Debug */,
+				22E8B0C52E4A644A00C6B54F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		22E8B0C62E4A644A00C6B54F /* Build configuration list for PBXNativeTarget "VIAIUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				22E8B0C72E4A644A00C6B54F /* Debug */,
+				22E8B0C82E4A644A00C6B54F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		22E8B0DE2E4A809D00C6B54F /* XCRemoteSwiftPackageReference "ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/ActiveLook/ios-sdk.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 4.1.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		22E8B0DF2E4A809D00C6B54F /* ActiveLookSDK */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 22E8B0DE2E4A809D00C6B54F /* XCRemoteSwiftPackageReference "ios-sdk" */;
+			productName = ActiveLookSDK;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 22E8B0972E4A644800C6B54F /* Project object */;
+}
